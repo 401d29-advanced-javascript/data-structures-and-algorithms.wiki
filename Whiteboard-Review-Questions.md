@@ -2,6 +2,7 @@
 - confirms specified output and input
 - creates visual of expected output and input
 - walks through thought process using visual input and output arrays
+- begin with big-O complexity
 - then begins algorithm in organized fashion
 - discusses case sensitive inputs like negative, odd, even numbers
 - asks interviewer if they understand them so far and if they can proceed to write pseudo code
