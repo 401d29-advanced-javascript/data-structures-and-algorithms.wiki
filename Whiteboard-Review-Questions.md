@@ -15,3 +15,4 @@
 - Does not start writing actual code until all pseudo code works in specified test cases
 - Explains WHY they use one method over another (EX: a while loop vs. a for loop)
 - Explains that they understand why the interviewer would make a suggestion to alter code.
+- Must ask CLARIFYING questions at the beginning of the problem domain
