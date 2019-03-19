@@ -1,4 +1,4 @@
-- writes down problem domain to start
+- writes down problem domain immediately
 - confirms specified output and input
 - creates visual of expected output and input
 - walks through thought process using visual input and output arrays
